@@ -47,7 +47,7 @@ River level is driven mainly by rainfall (+0.061 m per mm), elevation (−0.0007
 .
 ├── Nepal Flood  Analysis Code.py       # full analysis (exported from a Colab notebook)
 ├── nepal_flood_cross_sectional.csv     # 300 rows x 12 columns
-├── MTH_441_Course_Project_Final_3.pdf  # full written report
+├── MTH 441 Course Project Report.pdf  # full written report
 └── fig1_correlation.png ... fig9_logit_nonlinear_cv.png   # figures used in the report
 ```
 
